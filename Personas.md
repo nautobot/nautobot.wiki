@@ -4,7 +4,7 @@ Personas are used to describe user roles & responsibilities. They are valuable f
 
 # Persona Descriptions
 
-Each persona used 
+Each persona described here will be used beginning with the v1.2.0 release of Nautobot. 
 
 ## Ozzie the Operator
 

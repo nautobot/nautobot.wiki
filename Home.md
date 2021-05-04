@@ -8,9 +8,13 @@ This will be a living space for documentation and guides that change more often 
 
 Are you interested in how issues submitted to Nautobot are managed? Cool! Check out the section on [Issue Management](https://github.com/nautobot/nautobot/wiki/Issue-Management).
 
+# Personas
+
+Personas are used to describe user stories, feature requests, and to help illustrate the various roles of people who use Nautobot. Read more in the section on [Personas](https://github.com/nautobot/nautobot/wiki/Personas).
+
 # Unofficial Robot
 
-Watch this space for future awesomeness. For now, keep the peace, Citizens of Earth.
+Keep the peace, Citizens of Earth.
 
 ```
                          /[-])//  ___

@@ -1,6 +1,6 @@
 # Service Level Agreement
 
-- We will respond to all issues within 36 hours, Monday through Friday
+- The core team will respond to all issues within 36 hours, Monday through Friday
 - Issues submitted at the beginning of a given day can expect a response by the next business day
 - Issues submitted at the end of a given day can expect a response within two business days
 

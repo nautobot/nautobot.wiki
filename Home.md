@@ -6,7 +6,7 @@ This will be a living space for documentation and guides that change more often 
 
 # Managing issues
 
-Are you interested in how issues submitted to Nautobot are managed? Cool! Check out the section on [Issue Management](https://github.com/nautobot/nautobot/wiki/Issue-Management).
+Are you interested in how issues submitted to Nautobot are managed? Cool! Check out the section on [Issue Management](https://github.com/nautobot/nautobot/wiki/Work-Intake-&-Issue-Management).
 
 # Personas
 

@@ -1,6 +1,6 @@
-Definition of Done is a shared understanding of what it means for work to be completed. The following definitions of done have been established for the Nautobot project.
-
 With software, writing the code is only the first part. There's a lot more involved than just fixing a bug or adding a feature. For example, every bug fix should also have a regression test, or new features must have unit tests and documentation. The definition of done is how we encapsulate these associated requirements.
+
+Definition of Done is a shared understanding of what it means for work to be completed. The following definitions of done have been established for the Nautobot project.
 
 ## User Stories
 

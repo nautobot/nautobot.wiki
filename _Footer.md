@@ -1,1 +1,1 @@
-Visit us at `#nautobot` in the Network to Code community on Slack. Signup at [slack.networktocode.com](http://slack.networktocode.com).
+Visit us at `#nautobot` in the Network to Code community on Slack. Signup at [slack.networktocode.com](https://slack.networktocode.com).

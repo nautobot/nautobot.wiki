@@ -8,7 +8,7 @@
 
 Feature requests will be managed using the following workflow:
 
-![Nautobot Workflow-FR](https://user-images.githubusercontent.com/6332586/117458087-e5d54500-af17-11eb-84a9-acfebc7c0b33.png)
+![Nautobot Workflow-Feature Request](images/Nautobot-Workflow-Feature-Requests.png)
 
 # Bugs
 

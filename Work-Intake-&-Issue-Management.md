@@ -14,4 +14,4 @@ Feature requests will be managed using the following workflow:
 
 Bugs will be tagged with the label `type: bug` and will be immediately triaged and confirmed. 
 
-![Nautobot Workflow-Bug Report](https://user-images.githubusercontent.com/6332586/117458004-d229de80-af17-11eb-8435-77ac8b68ff65.png)
+![Nautobot Workflow-Bug Report](images/Nautobot-Workflow-Bugs.png)

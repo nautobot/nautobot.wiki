@@ -20,6 +20,10 @@ What does it actually mean for a body of work to be considered done? Check out o
 
 The official roadmap for Nautobot is hosted on the Network to Code website. Check out the [Nautobot Roadmap](https://www.networktocode.com/nautobot/roadmap/).
 
+# Release Schedule
+
+If you are curious when and how often we release new versions of Nautobot, please review the [Nautobot Release Schedule](https://nautobot.readthedocs.io/en/stable/development/#release-schedule).
+
 # Community
 
 We maintain a [central repository of community related initiatives and content](https://github.com/nautobot/community) for the Nautobot open source community. There you will an index of [community-focused content](https://github.com/nautobot/community/tree/main/content) (blogs, videos, presentations, etc.) and [monthly community meetings](https://github.com/nautobot/community/tree/main/meetings).

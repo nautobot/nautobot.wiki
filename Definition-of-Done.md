@@ -18,7 +18,7 @@ For a user story to be done, the following criteria must be satisfied:
   - Developer documentation has been updated
   - User-facing documentation has been updated
 - Refactoring, if any, has been completed
-- Peer Code Review performed
+- Peer Code Review performed and at lease one approval captured (other than the code author)
 - For feature work
   - Feature ok-ed by Product Owner
   - Feature is tested against acceptance criteria

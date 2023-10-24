@@ -18,7 +18,7 @@ What does it actually mean for a body of work to be considered done? Check out o
 
 # Roadmap
 
-The official roadmap for Nautobot is hosted on the Network to Code website. Check out the [Nautobot Roadmap](https://www.networktocode.com/nautobot/roadmap/).
+The official roadmap for Nautobot is hosted on the Network to Code website. Check out the [Nautobot Roadmap](https://networktocode.com/nautobot/).
 
 # Release Schedule
 

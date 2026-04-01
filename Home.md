@@ -22,7 +22,7 @@ The official roadmap for Nautobot is hosted on the Network to Code website. Chec
 
 # Release Schedule
 
-If you are curious when and how often we release new versions of Nautobot, please review the [Nautobot Release Schedule](https://nautobot.readthedocs.io/en/stable/development/#release-schedule).
+If you are curious when and how often we release new versions of Nautobot, please review the [Nautobot Release Schedule](https://docs.nautobot.com/projects/core/en/stable/release-notes/).
 
 # Community
 
